@@ -1,0 +1,100 @@
+k9s:
+  body:
+    fgColor: '#cdccce'
+    bgColor: '#21202e'
+    logoColor: '#a277ff'
+  prompt:
+    fgColor: '#edecee'
+    bgColor: '#21202e'
+    suggestColor: '#82e2ff'
+  help:
+    fgColor: '#cdccce'
+    bgColor: '#21202e'
+    sectionColor: '#61ffca'
+    keyColor: '#82e2ff'
+    numKeyColor: '#f694ff'
+  frame:
+    title:
+      fgColor: '#61ffca'
+      bgColor: '#21202e'
+      highlightColor: '#f694ff'
+      counterColor: '#ffca85'
+      filterColor: '#61ffca'
+    border:
+      fgColor: '#a277ff'
+      focusColor: '#82e2ff'
+    menu:
+      fgColor: '#cdccce'
+      keyColor: '#82e2ff'
+      numKeyColor: '#f694ff'
+    crumbs:
+      fgColor: '#21202e'
+      bgColor: '#f694ff'
+      activeColor: '#ffca85'
+    status:
+      newColor: '#82e2ff'
+      modifyColor: '#a277ff'
+      addColor: '#61ffca'
+      pendingColor: '#ffca85'
+      errorColor: '#ff6767'
+      highlightColor: '#5f5f6e'
+      killColor: '#f694ff'
+      completedColor: '#5f5f6e'
+  info:
+    fgColor: '#ffca85'
+    sectionColor: '#cdccce'
+  views:
+    table:
+      fgColor: '#cdccce'
+      bgColor: '#21202e'
+      cursorFgColor: '#21202e'
+      cursorBgColor: '#5f5f6e'
+      markColor: '#edecee'
+      header:
+        fgColor: '#ffca85'
+        bgColor: '#21202e'
+        sorterColor: '#82e2ff'
+    xray:
+      fgColor: '#cdccce'
+      bgColor: '#21202e'
+      cursorColor: '#5f5f6e'
+      cursorTextColor: '#21202e'
+      graphicColor: '#f694ff'
+    charts:
+      bgColor: '#21202e'
+      chartBgColor: '#21202e'
+      dialBgColor: '#21202e'
+      defaultDialColors:
+        - '#61ffca'
+        - '#ff6767'
+      defaultChartColors:
+        - '#61ffca'
+        - '#ff6767'
+      resourceColors:
+        cpu:
+          - '#a277ff'
+          - '#82e2ff'
+        mem:
+          - '#ffca85'
+          - '#f694ff'
+    yaml:
+      keyColor: '#82e2ff'
+      valueColor: '#cdccce'
+      colonColor: '#5f5f6e'
+    logs:
+      fgColor: '#cdccce'
+      bgColor: '#21202e'
+      indicator:
+        fgColor: '#82e2ff'
+        bgColor: '#21202e'
+        toggleOnColor: '#61ffca'
+        toggleOffColor: '#5f5f6e'
+  dialog:
+    fgColor: '#ffca85'
+    bgColor: '#5f5f6e'
+    buttonFgColor: '#21202e'
+    buttonBgColor: '#5f5f6e'
+    buttonFocusFgColor: '#21202e'
+    buttonFocusBgColor: '#a277ff'
+    labelFgColor: '#edecee'
+    fieldFgColor: '#cdccce'
